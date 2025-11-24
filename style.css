@@ -1,0 +1,319 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-image: url('Pink\ Kata\ Mutiara\ Wallpaper\ Telepon.png');
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(135deg, #eae1eb, #141116);
+    padding: 1rem 1.2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1.2rem;
+}
+
+.nav-links a {
+    color: aliceblue;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffd700;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem;
+    padding: 1.5rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 1.8rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h2 {
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.card p {
+    color: #666;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 40px;
+    background: #1b171d;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.footer {
+    background: rgb(82, 90, 90);
+    color: #eae1eb;
+    text-align: center;
+    padding: 10px;
+}
+
+/* --- RESPONSIVE --- */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .main-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        padding: 0.8rem 1rem;
+    }
+
+    .nav-links {
+        gap: 0.8rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .main-content {
+        grid-template-columns: 1fr;
+        padding: 1rem;
+    }
+
+    .card {
+        padding: 1.2rem;
+    }
+
+    footer {
+        padding: 15px 5px;
+    }
+}
+a { 
+    color: white; text-decoration: none;
+ }
+.catalog {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin: 30px;
+}
+
+.catalog .item {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.catalog .item img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.catalog .item h3 {
+    margin: 5px 0;
+    color: #4b0082;
+}
+
+.catalog .item p {
+    font-size: 14px;
+    color: #555;
+}
+/* SECTION */
+.testimoni-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.judul-testimoni {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #4b0082;
+}
+
+/* WRAPPER */
+.testimoni-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap; /* Biar rapi di HP */
+}
+
+/* CARD */
+.testimoni-card {
+    background: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.testimoni-card:hover {
+    transform: translateY(-5px);
+}
+
+/* FOTO PROFIL */
+.foto-profil {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #8b57ff;
+}
+
+.testimoni-card h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.testimoni-card p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.rating {
+    font-size: 18px;
+    color: #ffbb00;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 480px) {
+    .judul-testimoni {
+        font-size: 22px;
+    }
+
+    .testimoni-card {
+        width: 90%;
+        margin: auto;
+    }
+}
+/* SECTION */
+.promo-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.promo-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #4726a8;
+}
+
+/* CONTAINER */
+.promo-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.promo-card {
+    width: 280px;
+    background: white;
+    padding: 22px;
+    border-radius: 18px;
+    box-shadow: 0px 8px 22px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+    position: relative;
+}
+
+.promo-card:hover {
+    transform: translateY(-5px);
+}
+
+.promo-card h3 {
+    color: #5b2cff;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.promo-card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* TAG LABEL */
+.tag {
+    display: inline-block;
+    background: #ff4e4e;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.tag.blue { background: #3b82f6; }
+.tag.green { background: #10b981; }
+
+/* RESPONSIVE HP */
+@media (max-width: 480px) {
+    .promo-title {
+        font-size: 22px;
+    }
+
+    .promo-card {
+        width: 90%;
+        margin: auto;
+    }
+}
